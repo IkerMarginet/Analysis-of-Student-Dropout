@@ -1,0 +1,68 @@
+*Fonts utilitzades a analyzer.py:*
+
+SciPy Stats Documentation
+https://docs.scipy.org/doc/scipy/reference/stats.html
+
+pearsonr
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html
+
+linregress
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.linregress.html
+
+Documentació disponible del grau de Física (Universitat de Toulouse 3 Paul Sabatier)
+
+---
+
+*Fonts utilitzades a data_cleaner.py:*
+
+DataFrame.rename
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html
+
+DataFrame.drop
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html
+
+DataFrame.dropna
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dropna.html
+
+Wickham, Tidy Data (Journal of Statistical Software)
+DOI: 10.18637/jss.v059.i10
+
+
+---
+
+*Fonts utilitzades a data_loader.py:*
+
+pandas.read_excel
+https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html
+
+
+---
+
+*Fonts utilitzades a main.py:*
+
+https://docs.python.org/3/library/argparse.html
+
+per a la gestió d’arguments de línia de comandes
+
+PEP 8 – Python Style Guide
+https://peps.python.org/pep-0008/
+
+
+---
+
+*Fonts utilitzades a visualizer.py:*
+
+Colormaps (plt.cm.tab10)
+https://matplotlib.org/stable/tutorials/colors/colormaps.html
+
+Documentació disponible del grau de Física (Universitat de Toulouse 3 Paul Sabatier)
+
+
+---
+
+*Fonts utilitzades a test_analyzer.py:*
+
+Per a  integrar el testing
+https://docs.python.org/3/library/unittest.html
+
+Document 6 de l'aula de programació

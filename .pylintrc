@@ -1,0 +1,17 @@
+[MESSAGES CONTROL]
+# Desactivar missatges innecessaris
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    invalid-name,
+    too-few-public-methods,
+    too-many-arguments,
+    too-many-locals,
+    line-too-long
+
+[REPORTS]
+reports=no
+
+[FORMAT]
+max-line-length=100
